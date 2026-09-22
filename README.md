@@ -14,7 +14,7 @@ Repository: <https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarke
 
 Repository correspondence: Vyacheslav Beloussov ([beloslav1976@gmail.com](mailto:beloslav1976@gmail.com)). Citation metadata are provided in `CITATION.cff`.
 
-This tree is the `v0.2.0` Critical Care release package. The Zenodo concept DOI for all versions is [10.5281/zenodo.22228575](https://doi.org/10.5281/zenodo.22228575); the version-specific DOI will be added to the default branch after Zenodo mints it.
+This tree documents the `v0.2.0` Critical Care release package. The exact archived release is available under version-specific DOI [10.5281/zenodo.22896435](https://doi.org/10.5281/zenodo.22896435). The Zenodo concept DOI for all versions remains [10.5281/zenodo.22228575](https://doi.org/10.5281/zenodo.22228575).
 
 This release incorporates the 2026-09-17 to 2026-09-20 Critical Care audit updates.
 
@@ -51,7 +51,7 @@ A detailed map is provided in `docs/SCRIPT_TO_OUTPUT_MAP_2026-09-21.md`.
 
 Study-generated processed expression data have been deposited in GEO under accession GSE345856, and raw sequencing data under BioProject PRJNA1522244. The manuscript currently states that the GEO record is under private hold until 24 December 2026 and available to peer reviewers through GEO private-access mechanisms. Public unauthenticated browser verification may be blocked by NCBI anti-bot checks; use the NCBI Submission Portal for final private-hold/reviewer-link verification.
 
-The GitHub repository is public. The next release should be archived on Zenodo as a new version while retaining concept DOI 10.5281/zenodo.22228575.
+The GitHub repository is public. Release `v0.2.0` is archived on Zenodo as version DOI 10.5281/zenodo.22896435 while retaining concept DOI 10.5281/zenodo.22228575.
 
 ## Release checklist
 
@@ -59,5 +59,5 @@ The GitHub repository is public. The next release should be archived on Zenodo a
 - Script 169b/169c tested-gene-universe Table S3/Figure S2 supersedes the historical 152/154 Table S3/Figure S2 pair.
 - Script 164b supersedes the earlier 164 Figure S7 output for publication-facing Supplementary Figure S7.
 - Frozen statistics were not recalculated for typography-only figure changes.
-- Create the next GitHub release/tag only after reviewing the local sync diff.
-- Archive the exact GitHub release on Zenodo and then update the manuscript Availability statement with the new version DOI.
+- GitHub release/tag `v0.2.0` was created only after review of the local sync diff.
+- The exact GitHub release was archived automatically by Zenodo as version DOI 10.5281/zenodo.22896435.

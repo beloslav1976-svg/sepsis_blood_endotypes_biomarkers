@@ -19,4 +19,4 @@ This release updates the Critical Care sepsis repository/archive package after t
 
 Zenodo concept DOI remains 10.5281/zenodo.22228575.
 
-Version-specific DOI: update after Zenodo archives this exact release.
+Version-specific DOI: 10.5281/zenodo.22896435.

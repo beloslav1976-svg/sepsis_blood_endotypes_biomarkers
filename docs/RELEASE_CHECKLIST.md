@@ -25,11 +25,11 @@
 
 - GitHub URL for manuscript:
   `https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers`
-- Zenodo DOI for manuscript:
-  `https://doi.org/10.5281/zenodo.22228576`
+- Zenodo DOI for manuscript release `v0.2.0`:
+  `https://doi.org/10.5281/zenodo.22896435`
 - Concept DOI for all versions:
   `https://doi.org/10.5281/zenodo.22228575`
-- GitHub release tag created: `v0.1.0`.
+- GitHub release tag created: `v0.2.0`.
 - Release archived on Zenodo.
 - Save the Zenodo DOI and release tag in the submission files.
 

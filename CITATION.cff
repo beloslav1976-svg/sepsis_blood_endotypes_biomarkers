@@ -4,7 +4,7 @@ title: "A five-gene host-response score links blood transcriptomic endotypes to 
 version: "v0.2.0"
 date-released: "2026-09-22"
 repository-code: "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers"
-doi: "10.5281/zenodo.22228575"
+doi: "10.5281/zenodo.22896435"
 license: "MIT"
 authors:
   - family-names: "Beloussov"

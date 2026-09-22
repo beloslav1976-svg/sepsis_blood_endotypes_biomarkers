@@ -1,20 +1,5 @@
-# Data Availability Draft
+# Data Availability - Final Manuscript Text
 
-Primary human sequencing data accession information is pending final
-verification and should be inserted before submission.
+De-identified processed gene-expression data and associated non-sensitive sample metadata generated in this study have been deposited in the NCBI Gene Expression Omnibus (GEO) under accession GSE345856. Raw sequencing data have been deposited in the NCBI Sequence Read Archive (SRA) under the associated BioProject PRJNA1522244. The GEO record is currently under private hold until 24 December 2026 and is available to peer reviewers through GEO private-access mechanisms; the data will be released publicly in accordance with NCBI policies.
 
-Analysis code and frozen manuscript-facing outputs are available in a
-version-controlled GitHub repository:
-
-`https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers`
-
-The GitHub release is archived with Zenodo:
-
-`https://doi.org/10.5281/zenodo.22228576`
-
-Concept DOI for all versions:
-
-`https://doi.org/10.5281/zenodo.22228575`
-
-External validation analyses used publicly available datasets GSE154918 and
-GSE185263.
+Analysis code, manuscript-supporting outputs, supplementary tables, figure-generation materials, and provenance files are publicly available in the GitHub repository https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers and are archived on Zenodo under the version-specific DOI https://doi.org/10.5281/zenodo.22896435 [38]; the concept DOI representing all versions is https://doi.org/10.5281/zenodo.22228575. External evaluation analyses used the publicly available datasets GSE154918 [25] and GSE185263 [27], originally described in references [26] and [28], respectively.

@@ -20,9 +20,14 @@ Authoritative inputs: Beloussov_et_al_Critical_Care_Research.docx, SCRIPT_REGIST
 - Replaced freeze records with local final 167/168 freeze directories.
 - Regenerated MANIFEST.csv after local sync.
 
-## Publication blockers
+## Publication completion
 
-- GitHub push/release was not completed in this environment. The GitHub CLI token is invalid, and regular Git HTTPS helper is unavailable. The connected GitHub tool can read and update UTF-8 text files but cannot upload the binary release package or create a GitHub Release/Zenodo archive.
-- Zenodo new version was not created; no new version-specific DOI is available yet.
-- Manuscript DOCX was not edited because the Zenodo version DOI is still unchanged/unknown.
-- GEO/SRA unauthenticated browser verification was blocked by NCBI reCAPTCHA; final private-hold date and reviewer access should be checked in NCBI Submission Portal.
+- GitHub commit `e524b01` was pushed to `main`; annotated tag and GitHub release `v0.2.0` were created on 2026-09-22.
+- Zenodo automatically archived the exact GitHub release as `beloslav1976-svg/sepsis_blood_endotypes_biomarkers-v0.2.0.zip` (27,338,787 bytes; MD5 `687b0cc5269d49b934559d8f3fa8892c`).
+- Zenodo version DOI is 10.5281/zenodo.22896435; concept DOI remains 10.5281/zenodo.22228575.
+- Zenodo metadata were verified: title matches the Critical Care package title, version is `v0.2.0`, publication date is 2026-09-22, access is open, and the related identifier points to the GitHub `v0.2.0` tag.
+- The manuscript Availability statement and Zenodo reference should cite version DOI 10.5281/zenodo.22896435.
+
+## Remaining verification
+
+- GEO/SRA unauthenticated browser verification was blocked by NCBI reCAPTCHA. The manuscript records GSE345856, BioProject PRJNA1522244, private hold until 24 December 2026, and GEO reviewer access; confirm these private settings in the NCBI Submission Portal before journal submission.
