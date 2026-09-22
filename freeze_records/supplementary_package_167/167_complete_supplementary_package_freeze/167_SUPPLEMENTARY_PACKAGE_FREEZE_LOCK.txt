@@ -1,4 +1,4 @@
-﻿SUPPLEMENTARY PACKAGE FREEZE LOCK
+SUPPLEMENTARY PACKAGE FREEZE LOCK
 =================================
 
 Status: FROZEN_READY
@@ -10,6 +10,6 @@ New inferential statistics in Script 167: NO
 Integrity manifest: MD5
 
 Primary manifest:
-SEPSIS_PROJECT_DIR/results/blood_endotypes_biomarkers/167_complete_supplementary_package_freeze/tables/167_COMPLETE_Supplementary_Package_Manifest.xlsx
+${SEPSIS_PROJECT_DIR}/results/blood_endotypes_biomarkers/167_complete_supplementary_package_freeze/tables/167_COMPLETE_Supplementary_Package_Manifest.xlsx
 
-This file records the Supplementary package state that passed the critical Script 167 FINAL v2 integrity checks. Any subsequent modification of a frozen artifact will change its MD5 hash and should trigger a new Script 167 audit. 
+This file records the Supplementary package state that passed the critical Script 167 FINAL v2 integrity checks. Any subsequent modification of a frozen artifact will change its MD5 hash and should trigger a new Script 167 audit.

@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the associated Zenodo release and the peer-reviewed article when available."
-title: "Sepsis blood endotypes and biomarkers publication package"
-version: "v0.1.0"
-date-released: "2026-09-01"
+title: "A five-gene host-response score links blood transcriptomic endotypes to organ dysfunction severity in sepsis: publication package"
+version: "v0.2.0"
+date-released: "2026-09-22"
 repository-code: "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers"
-doi: "10.5281/zenodo.22228576"
+doi: "10.5281/zenodo.22228575"
 license: "MIT"
 authors:
   - family-names: "Beloussov"

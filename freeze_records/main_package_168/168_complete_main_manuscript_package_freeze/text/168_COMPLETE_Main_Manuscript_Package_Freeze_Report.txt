@@ -1,17 +1,17 @@
-﻿=====================================================================
+=====================================================================
 COMPLETE MAIN MANUSCRIPT PACKAGE FREEZE REPORT
 Script 168 FINAL
 =====================================================================
 
 Project:
-SEPSIS_PROJECT_DIR 
+${SEPSIS_PROJECT_DIR}
 
 Timestamp:
-2026-08-21 23:38:27.325787 
+2026-09-03 16:35:47.434074
 
 STATUS
 ------
-FROZEN_READY 
+FROZEN_READY
 
 MAIN MANUSCRIPT ARTIFACTS
 -------------------------
@@ -20,32 +20,32 @@ Main Figures 1-5
 
 SUPPLEMENTARY PACKAGE
 ---------------------
-Script 167 FROZEN_READY = TRUE 
+Script 167 FROZEN_READY = TRUE
 
 AUDIT SUMMARY
 -------------
 # A tibble: 11 × 4
    audit_item                                  expected observed status
-   <chr>                                       <chr>    <chr>    <chr> 
- 1 Supplementary package freeze lock           FOUND    TRUE     PASS  
- 2 Supplementary package FROZEN_READY          TRUE     TRUE     PASS  
- 3 Main Table 1                                1        1        PASS  
- 4 Readable Main Table 1                       1        1        PASS  
- 5 Main Figures PNG                            5        5        PASS  
- 6 Main Figures PDF                            5        5        PASS  
- 7 Main Figures TIFF                           5        5        PASS  
- 8 English main-figure captions                5        5        PASS  
- 9 Expected source-script provenance           PASS     TRUE     PASS  
-10 Possible direct identifiers in Main Table 1 0        0        PASS  
-11 Caption-label review notes                  manual … 0        CLEAR 
+   <chr>                                       <chr>    <chr>    <chr>
+ 1 Supplementary package freeze lock           FOUND    TRUE     PASS
+ 2 Supplementary package FROZEN_READY          TRUE     TRUE     PASS
+ 3 Main Table 1                                1        1        PASS
+ 4 Readable Main Table 1                       1        1        PASS
+ 5 Main Figures PNG                            5        5        PASS
+ 6 Main Figures PDF                            5        5        PASS
+ 7 Main Figures TIFF                           5        5        PASS
+ 8 English main-figure captions                5        5        PASS
+ 9 Expected source-script provenance           PASS     TRUE     PASS
+10 Possible direct identifiers in Main Table 1 0        0        PASS
+11 Caption-label review notes                  manual … 0        CLEAR
 
 NUMERICAL REPORTING GUARDRAILS
 ------------------------------
 # A tibble: 19 × 4
    domain            metric                 frozen_value reporting_note
-   <chr>             <chr>                  <chr>        <chr>         
- 1 Discovery cohort  Sepsis blood samples   35           BP            
- 2 Discovery cohort  Healthy blood controls 10           BC            
+   <chr>             <chr>                  <chr>        <chr>
+ 1 Discovery cohort  Sepsis blood samples   35           BP
+ 2 Discovery cohort  Healthy blood controls 10           BC
  3 Primary DE        Differentially expres… 2659         1660 up; 999 …
  4 Batch-adjusted DE Differentially expres… 4125         2093 up; 2032…
  5 Robust core       Genes                  1796         1133 up; 663 …
@@ -66,4 +66,4 @@ NUMERICAL REPORTING GUARDRAILS
 
 INTERPRETATION
 --------------
-The complete publication-facing main manuscript package passed the critical Script 168 integrity audit. Main Table 1 and Main Figures 1-5 are linked to the expected frozen source scripts. Required figure formats and English captions are present. The previously frozen Supplementary Package was confirmed. MD5 hashes define the frozen state. No inferential statistical analysis was performed. 
+The complete publication-facing main manuscript package passed the critical Script 168 integrity audit. Main Table 1 and Main Figures 1-5 are linked to the expected frozen source scripts. Required figure formats and English captions are present. The previously frozen Supplementary Package was confirmed. MD5 hashes define the frozen state. No inferential statistical analysis was performed.

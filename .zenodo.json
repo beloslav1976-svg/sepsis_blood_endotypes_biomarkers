@@ -1,5 +1,5 @@
 {
-  "title": "Sepsis blood endotypes and biomarkers publication package",
+  "title": "A five-gene host-response score links blood transcriptomic endotypes to organ dysfunction severity in sepsis: publication package",
   "upload_type": "software",
   "description": "Publication-facing R code, figures, tables, supplementary files, freeze records, and audit documentation for the blood transcriptomic sepsis endotype and biomarker manuscript.",
   "creators": [
@@ -27,11 +27,11 @@
     "critical care"
   ],
   "license": "mit",
-  "version": "v0.1.0",
-  "publication_date": "2026-09-01",
+  "version": "v0.2.0",
+  "publication_date": "2026-09-22",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers/tree/v0.1.0",
+      "identifier": "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers/tree/v0.2.0",
       "relation": "isSupplementTo",
       "resource_type": "software"
     }

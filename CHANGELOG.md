@@ -4,6 +4,23 @@ All notable changes to this repository are documented in this file.
 
 ## Unreleased
 
+## 0.2.0 - 2026-09-22
+
+- Updated the curated Critical Care package through Scripts 169b/169c.
+- Added foundational and upstream support scripts required to document the
+  blood-transcriptomic workflow.
+- Replaced the historical Table S3/Figure S2 package with the final
+  tested-gene-universe outputs.
+- Added the final 164b Supplementary Figure S7 publication patch and the
+  Critical Care V8 Figure 2 polish.
+- Refreshed final figures, supplementary files, and Scripts 167/168 freeze
+  records without recalculating frozen statistics for typography-only changes.
+- Excluded backup, superseded, and unrelated project-branch files.
+- Replaced private local path prefixes with the portable
+  `SEPSIS_PROJECT_DIR` setting throughout the public package.
+- Added the final repository/archive audit, script-to-output map, and refreshed
+  package manifest.
+
 ## 0.1.0 - 2026-09-01
 
 - Created a public GitHub repository for the blood endotype and biomarker

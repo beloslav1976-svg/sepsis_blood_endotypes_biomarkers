@@ -1,7 +1,12 @@
+.gitattributes text eol=lf
 *.md text eol=lf
 *.R text eol=lf
 *.csv text eol=lf
 *.txt text eol=lf
+*.json text eol=lf
+*.cff text eol=lf
+*.cff.template text eol=lf
+LICENSE text eol=lf
 *.xlsx binary
 *.docx binary
 *.pdf binary

@@ -1,6 +1,6 @@
 # Running the Public Scripts
 
-The publication-facing R scripts in `publication_scripts_135_168/` were adapted
+The publication-facing R scripts in `publication_scripts_135_169c/` were adapted
 for public release by removing personal local paths. They use the
 `SEPSIS_PROJECT_DIR` environment variable to locate the analysis project root.
 
@@ -23,7 +23,7 @@ If `SEPSIS_PROJECT_DIR` is not set, the scripts fall back to
 
 ```r
 Sys.setenv(SEPSIS_PROJECT_DIR = "/path/to/Sepsis_DESeq2")
-source("analysis_scripts/publication_scripts_135_168/168_audit_and_freeze_complete_main_manuscript_package.R")
+source("analysis_scripts/publication_scripts_135_169c/168_audit_and_freeze_complete_main_manuscript_package.R")
 ```
 
 The staged repository includes manuscript-facing outputs and freeze records, but
