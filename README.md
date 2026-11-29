@@ -4,7 +4,7 @@ This release accompanies “A Five-Gene Host-Response Score Links Blood Transcri
 
 ## Download the exact package
 
-Download the attached asset **IJMS_v0.3.0_PUBLIC_RELEASE_CANDIDATE_R2_2026-11-29.zip** from the [GitHub v0.3.0 release](https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers/releases/tag/v0.3.0). This ZIP is the authoritative versioned package and includes its SHA-256 manifest. GitHub-generated “Source code” archives are snapshots of the repository tree and are not substitutes for this attached R2 package.
+Download the attached asset **IJMS_v0.3.0_PUBLIC_RELEASE_CANDIDATE_R2_2026-11-29.zip** from the [GitHub v0.3.0 release](https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers/releases/tag/v0.3.0) or the [Zenodo v0.3.0 archive](https://doi.org/10.5281/zenodo.24651017). This ZIP is the authoritative versioned package and includes its SHA-256 manifest. GitHub-generated “Source code” archives are snapshots of the repository tree and are not substitutes for this attached R2 package.
 
 Archive SHA-256: `1D5DB40FFE987EB4A2967FB77CFC7E2E801CAE42339FD3A671FB44C4986CCE8F`.
 
@@ -24,6 +24,6 @@ The discovery-cohort processed expression data are deposited in GEO under access
 
 ## Citation and archive
 
-Authors: Vyacheslav Beloussov (ORCID 0000-0003-1922-156X), Vitaliy Strochkov (ORCID 0000-0003-3399-2942), and Nurlan Sandybayev (ORCID 0000-0003-1814-2798). The version-specific DOI for v0.3.0 will be added after Zenodo archival is confirmed. The all-versions concept DOI is [10.5281/zenodo.22228575](https://doi.org/10.5281/zenodo.22228575).
+Authors: Vyacheslav Beloussov (ORCID 0000-0003-1922-156X), Vitaliy Strochkov (ORCID 0000-0003-3399-2942), and Nurlan Sandybayev (ORCID 0000-0003-1814-2798). Cite this version using DOI [10.5281/zenodo.24651017](https://doi.org/10.5281/zenodo.24651017). The all-versions concept DOI is [10.5281/zenodo.22228575](https://doi.org/10.5281/zenodo.22228575).
 
 The repository's MIT license applies as stated in the repository. GEO and other third-party materials remain subject to their applicable source terms.
