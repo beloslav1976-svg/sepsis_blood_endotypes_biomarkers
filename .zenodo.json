@@ -1,43 +1,19 @@
 {
-  "title": "A five-gene host-response score links blood transcriptomic endotypes to organ dysfunction severity in sepsis: publication package",
+  "title": "IJMS Manuscript Revision and Reproducibility Package v0.3.0",
   "upload_type": "software",
-  "description": "Publication-facing R code, figures, tables, supplementary files, freeze records, and audit documentation for the blood transcriptomic sepsis endotype and biomarker manuscript.",
+  "description": "Reproducibility package for the IJMS manuscript ‘A Five-Gene Host-Response Score Links Blood Transcriptomic Endotypes to Organ Dysfunction Severity in Sepsis’ (manuscript ijms-4683867). This public release includes manuscript-aligned figures, eligible supplementary materials, analytical scripts, selected external-cohort results, standardization parameters, panel-selection provenance, and revision analyses. Restricted discovery-cohort clinical records are excluded. The independent Python check verifies the frozen GSE154918 AUC and GSE185263 SOFA correlation; it is not a full rerun of the R workflow.",
   "creators": [
-    {
-      "name": "Beloussov, Vyacheslav",
-      "orcid": "0000-0003-1922-156X"
-    },
-    {
-      "name": "Strochkov, Vitaliy",
-      "orcid": "0000-0003-3399-2942"
-    },
-    {
-      "name": "Sandybayev, Nurlan",
-      "orcid": "0000-0003-1814-2798"
-    }
+    {"name": "Beloussov, Vyacheslav", "orcid": "0000-0003-1922-156X"},
+    {"name": "Strochkov, Vitaliy", "orcid": "0000-0003-3399-2942"},
+    {"name": "Sandybayev, Nurlan", "orcid": "0000-0003-1814-2798"}
   ],
-  "keywords": [
-    "sepsis",
-    "blood transcriptomics",
-    "endotypes",
-    "biomarkers",
-    "targeted RNA sequencing",
-    "RNA-seq",
-    "DESeq2",
-    "critical care"
-  ],
+  "keywords": ["sepsis", "blood transcriptomics", "endotypes", "biomarkers", "targeted RNA sequencing", "RNA-seq", "DESeq2", "reproducibility", "IJMS"],
   "license": "mit",
-  "version": "v0.2.0",
-  "publication_date": "2026-09-22",
+  "version": "v0.3.0",
+  "publication_date": "2026-11-29",
   "related_identifiers": [
-    {
-      "identifier": "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers/tree/v0.2.0",
-      "relation": "isSupplementTo",
-      "resource_type": "software"
-    }
+    {"identifier": "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers/tree/v0.3.0", "relation": "isSupplementTo", "resource_type": "software"}
   ],
-  "custom": {
-    "code:codeRepository": "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers"
-  },
-  "notes": "If you use this release, please cite this software archive and the associated manuscript when its citation details become available."
+  "custom": {"code:codeRepository": "https://github.com/beloslav1976-svg/sepsis_blood_endotypes_biomarkers"},
+  "notes": "The archive contains no restricted discovery-cohort clinical records. The version-specific DOI will be assigned by Zenodo when the release is published."
 }
